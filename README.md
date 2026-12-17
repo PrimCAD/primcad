@@ -31,9 +31,9 @@
 
 | | |
 |---|---|
-| ![Сцена PrimCAD](site/assets/screen-primitives.png) | ![Фаски и скругления](site/assets/screen-chamfer.png) |
+| ![Сцена PrimCAD](https://primcad.ru/assets/screen-primitives.png) | ![Фаски и скругления](https://primcad.ru/assets/screen-chamfer.png) |
 | Шестерня, резьба и гайка в одной сцене | Фаски и скругления рёбер |
-| ![Линейка и замеры](site/assets/screen-grid.png) | ![Резьбы и профили](site/assets/screen-threads.png) |
+| ![Линейка и замеры](https://primcad.ru/assets/screen-grid.png) | ![Резьбы и профили](https://primcad.ru/assets/screen-threads.png) |
 | Линейка с магнитом к рёбрам | Резьбы с разными профилями |
 
 ## Обратная связь
