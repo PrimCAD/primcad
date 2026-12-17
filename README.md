@@ -52,17 +52,3 @@
 ## Лицензия
 
 PrimCAD распространяется бесплатно для личного и коммерческого использования на условиях соглашения [LICENSE.txt](LICENSE.txt). Авторские права на созданные в программе модели принадлежат вам.
-
----
-
-### Для разработчиков
-
-Python 3.12, ядро на [build123d](https://github.com/gumyr/build123d) / OpenCASCADE, интерфейс Qt6 (PySide6), точка входа — `app_qt.py`.
-
-```bash
-.venv\Scripts\python.exe app_qt.py          # запуск
-.venv\Scripts\python.exe tests\test_smoke.py   # проверки
-packaging\build_win_installer.bat           # сборка дистрибутива
-```
-
-Структура: `core/` — геометрия и фигуры (`core/shapes_lib/`), `qtui/` — Qt-интерфейс, `tests/` — пробы и регресс, `packaging/` — сборка, `site/` — сайт проекта. Устаревший браузерный интерфейс (`server/`, `ui/`) подлежит удалению.
