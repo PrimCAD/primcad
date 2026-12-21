@@ -7,15 +7,10 @@
 Сайт проекта: **[primcad.ru](https://primcad.ru)**
 
 ## Скачать
-
-| | Файл | Размер |
-|---|---|---|
-| Windows (установщик) | [setup-PrimCAD-0.5.1.exe](https://github.com/PrimCAD/primcad/releases/download/v0.5.1b/setup-PrimCAD-0.5.1.exe) | 104 МБ |
-| Windows (портативная) | [PrimCAD-portable-win64.zip](https://github.com/PrimCAD/primcad/releases/download/v0.5.1b/PrimCAD-portable-win64.zip) | 154 МБ |
-
+Все выпуски: [Releases](https://github.com/PrimCAD/primcad/releases).
 Требования: Windows 10/11 (64-bit), дополнительные библиотеки не нужны.
 Портативная версия — распаковать архив и запустить `PrimCAD\PrimCAD.exe`, установка не требуется.
-Все выпуски: [Releases](https://github.com/PrimCAD/primcad/releases).
+
 
 ## Возможности
 
@@ -43,7 +38,7 @@
 - **Ошибка или сбой** — напишите, что делали и что получилось (скриншот/файл проекта приветствуются). Каждое обращение разбирается индивидуально.
 - **Не хватает фигуры** — опишите деталь и приложите эскиз (можно нарисовать от руки). Если идея вписывается в PrimCAD, фигура может появиться в будущих релизах.
 
-Почта: **primcad@mail.ru** (также указана в `LICENSE.txt`).
+Почта: **help@primcad.ru** (также указана в `LICENSE.txt`).
 
 ## Планы
 
